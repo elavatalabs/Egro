@@ -1,0 +1,210 @@
+<resources>
+    <string name="app_name">Ergó</string>
+    <string name="brand_tagline">Αξιόπιστες τοπικές εργασίες</string>
+    <string name="brand_staging_label">ΔΟΚΙΜΑΣΤΙΚΟ MVP</string>
+
+    <!-- Locale -->
+    <string name="locale_toggle_cd">Αλλαγή γλώσσας</string>
+    <string name="locale_en">EN</string>
+    <string name="locale_el">ΕΛ</string>
+
+    <!-- Roles -->
+    <string name="role_customer">Πελάτης</string>
+    <string name="role_provider">Επαγγελματίας</string>
+    <string name="role_switch_cd">Εναλλαγή ενεργού ρόλου</string>
+    <string name="role_unlock_provider">Δημιουργία προφίλ επαγγ.</string>
+    <string name="role_unlock_provider_desc">Προσφέρετε υπηρεσίες σε Αθήνα ή Θεσσαλονίκη με τον ίδιο λογαριασμό.</string>
+
+    <!-- Setup Required -->
+    <string name="setup_title">Απαιτείται ρύθμιση</string>
+    <string name="setup_subtitle">Συνδέστε το Ergó σε ένα ιδιωτικό staging έργο Supabase για πραγματική είσοδο και αποθηκευμένες κρατήσεις.</string>
+    <string name="setup_why_title">Χωρίς ψεύτικα δεδομένα</string>
+    <string name="setup_why_body">Αυτό το MVP δεν χρησιμοποιεί εικονική είσοδο ούτε στατικές καταχωρίσεις. Ορίστε τα ασφαλή κλειδιά πελάτη παρακάτω, κάντε εκ νέου build και συνδεθείτε.</string>
+    <string name="setup_checklist_title">Απαιτούμενες παράμετροι</string>
+    <string name="setup_key_url">SUPABASE_URL (https://…supabase.co)</string>
+    <string name="setup_key_anon">SUPABASE_ANON_KEY (μόνο publishable key)</string>
+    <string name="setup_never_secret">Μην ενσωματώνετε ποτέ service_role key ή κωδικό βάσης στην εφαρμογή Android.</string>
+    <string name="setup_where_hint">Ορίστε τις τιμές στα AI Studio Secrets ή στο τοπικό αρχείο .env και ξαναχτίστε την εφαρμογή.</string>
+    <string name="setup_check_again">Έλεγχος ρύθμισης ξανά</string>
+    <string name="setup_still_missing">Η ρύθμιση λείπει ακόμα ή περιέχει προσωρινές τιμές.</string>
+    <string name="setup_status_missing">Δεν ρυθμίστηκε</string>
+    <string name="setup_status_placeholder">Εντοπίστηκε placeholder</string>
+    <string name="setup_status_invalid_url">Απαιτείται HTTPS URL</string>
+
+    <!-- Auth -->
+    <string name="auth_title">Ergó</string>
+    <string name="auth_heading_signin">Σύνδεση στον λογαριασμό</string>
+    <string name="auth_heading_signup">Νέος δοκιμαστικός λογαριασμός</string>
+    <string name="auth_tab_signin">Σύνδεση</string>
+    <string name="auth_tab_signup">Εγγραφή</string>
+    <string name="auth_email">Ηλεκτρ. ταχυδρομείο</string>
+    <string name="auth_password">Κωδικός πρόσβασης</string>
+    <string name="auth_full_name">Ονοματεπώνυμο</string>
+    <string name="auth_password_hint">Τουλάχιστον 8 χαρακτήρες</string>
+    <string name="auth_role_intent_label">Αρχικός χώρος</string>
+    <string name="auth_submit_signin">Σύνδεση</string>
+    <string name="auth_submit_signup">Δημιουργία</string>
+    <string name="auth_staging_note">Μόνο email/κωδικός για staging. Απενεργοποιήστε το Confirm Email στο Supabase staging για δοκιμές χωρίς αποστολή email.</string>
+    <string name="auth_sign_out">Αποσύνδεση</string>
+    <string name="auth_sign_out_cd">Αποσύνδεση από το Ergó</string>
+    <string name="auth_error_email_invalid">Εισάγετε έγκυρο email.</string>
+    <string name="auth_error_password_short">Ο κωδικός πρέπει να έχει τουλάχιστον 8 χαρακτήρες.</string>
+    <string name="auth_error_name_required">Εισάγετε το όνομά σας.</string>
+    <string name="auth_error_invalid_credentials">Το email ή ο κωδικός δεν έγιναν δεκτά.</string>
+    <string name="auth_error_signed_out">Η συνεδρία έληξε. Συνδεθείτε ξανά.</string>
+    <string name="auth_signup_needs_confirm">Ο λογαριασμός δημιουργήθηκε. Επιβεβαιώστε το email ή απενεργοποιήστε την επιβεβαίωση στο staging.</string>
+
+    <!-- Cities -->
+    <string name="city_athens">Αθήνα</string>
+    <string name="city_thessaloniki">Θεσσαλονίκη</string>
+    <string name="city_label">Περιοχή εξυπηρέτησης</string>
+    <string name="neighborhood_label">Συνοικία (γενική)</string>
+
+    <!-- Categories -->
+    <string name="category_all">Όλες</string>
+    <string name="category_cleaning">Καθαρισμός</string>
+    <string name="category_plumbing">Υδραυλικά</string>
+    <string name="category_electrical">Ηλεκτρολογικά</string>
+    <string name="category_moving">Μετακομίσεις</string>
+    <string name="category_painting">Βαψίματα</string>
+    <string name="category_repairs">Επισκευές</string>
+
+    <!-- Customer Home -->
+    <string name="customer_greeting">Βρείτε τοπικούς τεχνίτες</string>
+    <string name="customer_subtitle">Ανεβάστε αίτημα, συγκρίνετε προσφορές σε € και κλείστε έναν επαγγελματία.</string>
+    <string name="customer_cta_post">Νέο αίτημα</string>
+    <string name="section_services">Υπηρεσίες</string>
+    <string name="section_matching_pros">Διαθέσιμοι επαγγ.</string>
+    <string name="section_my_requests">Τα αιτήματά μου</string>
+    <string name="section_my_bookings">Κρατήσεις</string>
+    <string name="empty_pros_title">Δεν υπάρχουν επαγγελματίες</string>
+    <string name="empty_pros_body">Κανένα προφίλ δεν ταιριάζει σε αυτή την πόλη και κατηγορία. Συνδεθείτε ως επαγγελματίας για να δημιουργήσετε ένα.</string>
+    <string name="empty_requests_title">Κανένα αίτημα ακόμα</string>
+    <string name="empty_requests_body">Περιγράψτε την εργασία σας για να λάβετε προσφορές σε € από επαγγελματίες της περιοχής.</string>
+    <string name="empty_bookings_title">Καμία κράτηση ακόμα</string>
+    <string name="empty_bookings_body">Αποδεχτείτε μία προσφορά για να επιβεβαιώσετε κράτηση.</string>
+    <string name="provider_callout_from">Από %1$s</string>
+    <string name="provider_available">Διαθέσιμος</string>
+    <string name="provider_paused">Σε παύση</string>
+    <string name="quotes_count_zero">Καμία προσφορά</string>
+    <string name="quotes_count_one">1 προσφορά</string>
+    <string name="quotes_count_other">%1$d προσφορές</string>
+    <string name="request_next_review">Δείτε προσφορές</string>
+    <string name="request_next_waiting">Αναμονή</string>
+    <string name="request_next_booked">Δείτε κράτηση</string>
+
+    <!-- Create Request -->
+    <string name="create_request_title">Νέο αίτημα εργασίας</string>
+    <string name="create_request_category">Κατηγορία</string>
+    <string name="create_request_title_field">Σύντομος τίτλος</string>
+    <string name="create_request_title_hint">π.χ. Διαρροή νεροχύτη κουζίνας</string>
+    <string name="create_request_description">Περιγραφή (ορατή σε κατάλληλους επαγγ.)</string>
+    <string name="create_request_description_hint">Χωρίς τηλέφωνο ή ακριβή διεύθυνση.</string>
+    <string name="create_request_private_address">Ιδιωτική διεύθυνση (κρυφή έως την κράτηση)</string>
+    <string name="create_request_private_address_hint">Οδός, όροφος, κουδούνι — ορατά μόνο μετά την αποδοχή.</string>
+    <string name="create_request_date">Προτιμώμενη ημερ. (ΗΗ/ΜΜ/ΕΕΕΕ)</string>
+    <string name="create_request_budget_min">Ελάχ. ποσό (€)</string>
+    <string name="create_request_budget_max">Μέγ. ποσό (€)</string>
+    <string name="create_request_submit">Δημοσίευση</string>
+    <string name="create_request_privacy_banner">Οι κατάλληλοι επαγγελματίες βλέπουν μόνο πόλη, συνοικία, κατηγορία, περιγραφή, ημερομηνία και εύρος τιμής.</string>
+    <string name="validation_required">Απαιτείται συμπλήρωση.</string>
+    <string name="validation_title_short">Εισάγετε τουλάχιστον 4 χαρακτήρες.</string>
+    <string name="validation_desc_short">Περιγράψτε την εργασία (τουλ. 12 χαρακτήρες).</string>
+    <string name="validation_date_format">Χρησιμοποιήστε ΗΗ/ΜΜ/ΕΕΕΕ (π.χ. 28/12/2026).</string>
+    <string name="validation_budget_range">Εισάγετε έγκυρα ποσά σε € (μέγ. ≥ ελάχ.).</string>
+
+    <!-- Request Detail / Quotes -->
+    <string name="request_detail_title">Λεπτομέρειες αιτήματος</string>
+    <string name="request_private_note_label">Ιδιωτική διεύθυνση (μόνο συμμετέχοντες)</string>
+    <string name="request_budget_label">Εύρος προϋπολογισμού</string>
+    <string name="request_preferred_date_label">Επιθυμητή ημερομηνία</string>
+    <string name="section_received_quotes">Ληφθείσες προσφορές</string>
+    <string name="empty_quotes_title">Αναμονή προσφορών</string>
+    <string name="empty_quotes_body">Οι κατάλληλοι επαγγελματίες μπορούν να στείλουν εδώ προσφορά σε €.</string>
+    <string name="quote_accept_action">Αποδοχή</string>
+    <string name="quote_accept_confirm_title">Αποδοχή προσφοράς;</string>
+    <string name="quote_accept_confirm_body">Η αποδοχή %1$s από %2$s δημιουργεί κράτηση και απορρίπτει ατομικά τις υπόλοιπες ανοιχτές προσφορές.</string>
+    <string name="quote_accept_confirm_button">Επιβεβαίωση</string>
+    <string name="quote_conflict_error">Έχει ήδη γίνει αποδοχή άλλης προσφοράς για αυτό το αίτημα. Η λίστα ανανεώθηκε.</string>
+    <string name="quote_duration_hours">Εκτ. %1$s ώρ.</string>
+    <string name="quote_status_pending">Εκκρεμεί</string>
+    <string name="quote_status_accepted">Εγκρίθηκε</string>
+    <string name="quote_status_rejected">Δεν επιλέχθηκε</string>
+    <string name="quote_status_withdrawn">Αποσύρθηκε</string>
+
+    <!-- Provider Home & Profile -->
+    <string name="provider_greeting">Χώρος επαγγελματία</string>
+    <string name="provider_subtitle">Δείτε κατάλληλα αιτήματα (γενική τοποθεσία) και στείλτε προσφορές σε €.</string>
+    <string name="provider_profile_setup_title">Δημιουργία προφίλ δεξιοτήτων</string>
+    <string name="provider_profile_setup_body">Ορίστε πόλη, συνοικίες, κατηγορίες και ελάχιστη χρέωση επίσκεψης.</string>
+    <string name="provider_profile_cta">Δημιουργία προφίλ</string>
+    <string name="provider_profile_edit">Επεξεργασία</string>
+    <string name="provider_profile_screen_title">Προφίλ επαγγελματία</string>
+    <string name="provider_business_name">Επωνυμία ή όνομα</string>
+    <string name="provider_bio">Σύντομη περιγραφή</string>
+    <string name="provider_callout_fee">Ελάχιστη χρέωση (€)</string>
+    <string name="provider_categories_label">Κατηγορίες</string>
+    <string name="provider_neighborhoods_label">Συνοικίες κάλυψης</string>
+    <string name="provider_availability_label">Δέχομαι νέα αιτήματα</string>
+    <string name="provider_profile_save">Αποθήκευση</string>
+    <string name="provider_profile_saved">Το προφίλ αποθηκεύτηκε.</string>
+    <string name="provider_error_no_category">Επιλέξτε τουλάχιστον μία κατηγορία.</string>
+    <string name="provider_error_no_neighborhood">Επιλέξτε τουλάχιστον μία συνοικία.</string>
+    <string name="section_eligible_requests">Κατάλληλα αιτήματα</string>
+    <string name="section_my_quotes">Οι προσφορές μου</string>
+    <string name="empty_eligible_title">Κανένα ανοιχτό αίτημα</string>
+    <string name="empty_eligible_body">Εδώ εμφανίζονται αιτήματα που ταιριάζουν με την πόλη και τις κατηγορίες σας.</string>
+    <string name="empty_my_quotes_title">Καμία προσφορά ακόμα</string>
+    <string name="empty_my_quotes_body">Ανοίξτε ένα κατάλληλο αίτημα για να στείλετε προσφορά σε €.</string>
+    <string name="privacy_safe_badge">Γενική περιοχή</string>
+    <string name="action_send_quote">Αποστολή προσφοράς</string>
+    <string name="already_quoted_label">Εστάλη προσφορά</string>
+
+    <!-- Submit Quote -->
+    <string name="submit_quote_title">Υποβολή προσφοράς (€)</string>
+    <string name="submit_quote_amount">Συνολικό ποσό (€)</string>
+    <string name="submit_quote_hours">Εκτιμώμενες ώρες (προαιρ.)</string>
+    <string name="submit_quote_message">Τι περιλαμβάνεται</string>
+    <string name="submit_quote_message_hint">Υλικά, χρόνος ή σημειώσεις ελέγχου.</string>
+    <string name="submit_quote_button">Αποστολή</string>
+    <string name="submit_quote_success">Η προσφορά υποβλήθηκε.</string>
+    <string name="validation_amount_positive">Εισάγετε ποσό μεγαλύτερο από €0.</string>
+
+    <!-- Request & Booking Status -->
+    <string name="status_open">Ανοιχτό</string>
+    <string name="status_booked">Κλεισμένο</string>
+    <string name="status_cancelled">Ακυρωμένο</string>
+    <string name="booking_status_confirmed">Επιβεβαιωμένη</string>
+    <string name="booking_status_scheduled">Προγραμματ.</string>
+    <string name="booking_status_in_progress">Σε εξέλιξη</string>
+    <string name="booking_status_completed">Ολοκληρωμένη</string>
+    <string name="booking_status_cancelled">Ακυρωμένη</string>
+
+    <!-- Booking Detail -->
+    <string name="booking_detail_title">Κράτηση</string>
+    <string name="booking_reference_label">Κωδικός</string>
+    <string name="booking_agreed_price">Συμφωνημένο ποσό</string>
+    <string name="booking_participants_only">Ορατή μόνο στον πελάτη και στον επαγγελματία.</string>
+    <string name="booking_no_payments_note">Δοκιμαστική κράτηση MVP: δεν γίνεται ηλεκτρονική πληρωμή.</string>
+    <string name="booking_next_action">Επόμενη ενέργεια</string>
+    <string name="booking_action_schedule">Προγραμματισμός</string>
+    <string name="booking_action_start">Έναρξη εργασίας</string>
+    <string name="booking_action_complete">Ολοκλήρωση</string>
+    <string name="booking_action_cancel">Ακύρωση κράτησης</string>
+    <string name="booking_timeline_title">Εξέλιξη κατάστασης</string>
+    <string name="booking_updated">Η κατάσταση ενημερώθηκε.</string>
+
+    <!-- States & Common -->
+    <string name="common_loading">Φόρτωση από Supabase…</string>
+    <string name="common_retry">Επανάληψη</string>
+    <string name="common_refresh">Ανανέωση</string>
+    <string name="common_back_cd">Επιστροφή</string>
+    <string name="common_cancel">Άκυρο</string>
+    <string name="common_save">Αποθήκευση</string>
+    <string name="common_error_title">Αδυναμία σύνδεσης στο backend</string>
+    <string name="common_error_network">Δεν υπάρχει σύνδεση ή έληξε ο χρόνος αναμονής. Δεν προβάλλονται ψεύτικα δεδομένα.</string>
+    <string name="common_error_generic">Το αίτημα απέτυχε. Δοκιμάστε ξανά.</string>
+    <string name="common_dismiss">Κλείσιμο</string>
+    <string name="common_request_created">Το αίτημα δημοσιεύθηκε.</string>
+    <string name="common_booking_confirmed">Η προσφορά εγκρίθηκε και η κράτηση επιβεβαιώθηκε.</string>
+</resources>

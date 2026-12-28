@@ -1,0 +1,45 @@
+# Ergó Local/Staging Supabase Config (Placeholders Only)
+project_id = "ergo-staging-placeholder"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public"]
+extra_search_path = ["public"]
+max_rows = 200
+
+[db]
+port = 54322
+major_version = 15
+
+[auth]
+enabled = true
+# Staging only: keep email confirmation disabled for fast two-account testing without sending mail.
+enable_signup = true
+minimum_password_length = 8
+
+[auth.email]
+enable_signup = true
+double_confirm_changes = false
+enable_confirmations = false
+
+[functions.upsert-provider-profile]
+verify_jwt = true
+
+[functions.match-providers]
+verify_jwt = true
+
+[functions.create-service-request]
+verify_jwt = true
+
+[functions.list-eligible-requests]
+verify_jwt = true
+
+[functions.submit-quote]
+verify_jwt = true
+
+[functions.accept-quote]
+verify_jwt = true
+
+[functions.transition-booking-status]
+verify_jwt = true

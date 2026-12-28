@@ -1,0 +1,210 @@
+<resources>
+    <string name="app_name">Ergó</string>
+    <string name="brand_tagline">Trusted local work in Greece</string>
+    <string name="brand_staging_label">STAGING MVP</string>
+
+    <!-- Locale -->
+    <string name="locale_toggle_cd">Switch language</string>
+    <string name="locale_en">EN</string>
+    <string name="locale_el">ΕΛ</string>
+
+    <!-- Roles -->
+    <string name="role_customer">Customer</string>
+    <string name="role_provider">Provider</string>
+    <string name="role_switch_cd">Switch active role</string>
+    <string name="role_unlock_provider">Set up provider profile</string>
+    <string name="role_unlock_provider_desc">Offer services in Athens or Thessaloniki using this same account.</string>
+
+    <!-- Setup Required -->
+    <string name="setup_title">Staging setup required</string>
+    <string name="setup_subtitle">Connect Ergó to a private staging Supabase project to enable real authentication and persisted bookings.</string>
+    <string name="setup_why_title">No fake data or local fallbacks</string>
+    <string name="setup_why_body">This MVP refuses simulated login or hardcoded listings. Configure the client-safe staging values below, rebuild, and sign in with two test accounts.</string>
+    <string name="setup_checklist_title">Required client-safe keys</string>
+    <string name="setup_key_url">SUPABASE_URL (https://…supabase.co)</string>
+    <string name="setup_key_anon">SUPABASE_ANON_KEY (publishable key only)</string>
+    <string name="setup_never_secret">Never embed a service_role key or database password in the Android app.</string>
+    <string name="setup_where_hint">Add values in AI Studio Secrets or your local untracked .env file, then rebuild the app.</string>
+    <string name="setup_check_again">Check configuration again</string>
+    <string name="setup_still_missing">Configuration is still missing or using placeholder values.</string>
+    <string name="setup_status_missing">Not configured</string>
+    <string name="setup_status_placeholder">Placeholder detected</string>
+    <string name="setup_status_invalid_url">Requires HTTPS URL</string>
+
+    <!-- Auth -->
+    <string name="auth_title">Ergó</string>
+    <string name="auth_heading_signin">Sign in to your staging account</string>
+    <string name="auth_heading_signup">Create a staging account</string>
+    <string name="auth_tab_signin">Sign in</string>
+    <string name="auth_tab_signup">Create account</string>
+    <string name="auth_email">Email address</string>
+    <string name="auth_password">Password</string>
+    <string name="auth_full_name">Full name</string>
+    <string name="auth_password_hint">At least 8 characters</string>
+    <string name="auth_role_intent_label">Initial workspace</string>
+    <string name="auth_submit_signin">Sign in</string>
+    <string name="auth_submit_signup">Create account</string>
+    <string name="auth_staging_note">Staging email/password auth only. Disable Confirm Email in your staging Supabase project to test without sending mail.</string>
+    <string name="auth_sign_out">Sign out</string>
+    <string name="auth_sign_out_cd">Sign out of Ergó</string>
+    <string name="auth_error_email_invalid">Enter a valid email address.</string>
+    <string name="auth_error_password_short">Password must be at least 8 characters.</string>
+    <string name="auth_error_name_required">Enter your name.</string>
+    <string name="auth_error_invalid_credentials">Email or password was not accepted by Supabase Auth.</string>
+    <string name="auth_error_signed_out">Your session expired. Sign in again to continue.</string>
+    <string name="auth_signup_needs_confirm">Account created. Confirm your email in staging Supabase, or disable email confirmation for staging testing.</string>
+
+    <!-- Cities -->
+    <string name="city_athens">Athens</string>
+    <string name="city_thessaloniki">Thessaloniki</string>
+    <string name="city_label">Service area</string>
+    <string name="neighborhood_label">Neighborhood (coarse)</string>
+
+    <!-- Categories -->
+    <string name="category_all">All services</string>
+    <string name="category_cleaning">Cleaning</string>
+    <string name="category_plumbing">Plumbing</string>
+    <string name="category_electrical">Electrical</string>
+    <string name="category_moving">Moving</string>
+    <string name="category_painting">Painting</string>
+    <string name="category_repairs">Repairs</string>
+
+    <!-- Customer Home -->
+    <string name="customer_greeting">Find local craftspeople</string>
+    <string name="customer_subtitle">Post a request, compare real EUR quotes, and book one pro.</string>
+    <string name="customer_cta_post">Post a request</string>
+    <string name="section_services">Services</string>
+    <string name="section_matching_pros">Matching providers</string>
+    <string name="section_my_requests">My requests</string>
+    <string name="section_my_bookings">Bookings</string>
+    <string name="empty_pros_title">No matching providers yet</string>
+    <string name="empty_pros_body">No verified staging provider profiles match this city and category. Sign in as a provider account to create one.</string>
+    <string name="empty_requests_title">No service requests yet</string>
+    <string name="empty_requests_body">Describe the work you need done and local pros in the same city and category can submit quotes in EUR.</string>
+    <string name="empty_bookings_title">No bookings yet</string>
+    <string name="empty_bookings_body">Accept one quote on a request to confirm a booking.</string>
+    <string name="provider_callout_from">From %1$s</string>
+    <string name="provider_available">Available</string>
+    <string name="provider_paused">Paused</string>
+    <string name="quotes_count_zero">No quotes yet</string>
+    <string name="quotes_count_one">1 quote</string>
+    <string name="quotes_count_other">%1$d quotes</string>
+    <string name="request_next_review">Review quotes</string>
+    <string name="request_next_waiting">Waiting for quotes</string>
+    <string name="request_next_booked">View booking</string>
+
+    <!-- Create Request -->
+    <string name="create_request_title">New service request</string>
+    <string name="create_request_category">Category</string>
+    <string name="create_request_title_field">Short title</string>
+    <string name="create_request_title_hint">e.g. Fix leaking kitchen sink</string>
+    <string name="create_request_description">Scope summary (visible to matching pros)</string>
+    <string name="create_request_description_hint">Describe the task without phone numbers or street addresses.</string>
+    <string name="create_request_private_address">Private address note (hidden until booked)</string>
+    <string name="create_request_private_address_hint">Street, floor, buzzer — shared only after you accept a quote.</string>
+    <string name="create_request_date">Preferred date (DD/MM/YYYY)</string>
+    <string name="create_request_budget_min">Budget min (€)</string>
+    <string name="create_request_budget_max">Budget max (€)</string>
+    <string name="create_request_submit">Publish request</string>
+    <string name="create_request_privacy_banner">Eligible providers only see your city, neighborhood, category, scope summary, preferred date, and budget band.</string>
+    <string name="validation_required">This field is required.</string>
+    <string name="validation_title_short">Enter at least 4 characters.</string>
+    <string name="validation_desc_short">Add at least 12 characters describing the work.</string>
+    <string name="validation_date_format">Use DD/MM/YYYY format (e.g. 28/12/2026).</string>
+    <string name="validation_budget_range">Enter valid positive EUR amounts (max ≥ min).</string>
+
+    <!-- Request Detail / Quotes -->
+    <string name="request_detail_title">Request details</string>
+    <string name="request_private_note_label">Private address (participants only)</string>
+    <string name="request_budget_label">Budget band</string>
+    <string name="request_preferred_date_label">Preferred date</string>
+    <string name="section_received_quotes">Quotes received</string>
+    <string name="empty_quotes_title">Waiting for quotes</string>
+    <string name="empty_quotes_body">Matching providers can review the coarse summary and send a EUR quote here.</string>
+    <string name="quote_accept_action">Accept quote</string>
+    <string name="quote_accept_confirm_title">Accept this quote?</string>
+    <string name="quote_accept_confirm_body">Accepting %1$s from %2$s creates a binding staging booking and declines all other open quotes for this request atomically.</string>
+    <string name="quote_accept_confirm_button">Confirm booking</string>
+    <string name="quote_conflict_error">Another quote was already accepted for this request. The list has been refreshed.</string>
+    <string name="quote_duration_hours">Est. %1$s h</string>
+    <string name="quote_status_pending">Pending</string>
+    <string name="quote_status_accepted">Accepted</string>
+    <string name="quote_status_rejected">Not selected</string>
+    <string name="quote_status_withdrawn">Withdrawn</string>
+
+    <!-- Provider Home & Profile -->
+    <string name="provider_greeting">Provider workspace</string>
+    <string name="provider_subtitle">Review privacy-safe eligible requests and send clear EUR quotes.</string>
+    <string name="provider_profile_setup_title">Create your skill profile</string>
+    <string name="provider_profile_setup_body">Set your city, neighborhoods, categories, and starting call-out fee so customers can match with you.</string>
+    <string name="provider_profile_cta">Create profile</string>
+    <string name="provider_profile_edit">Edit profile</string>
+    <string name="provider_profile_screen_title">Skill profile</string>
+    <string name="provider_business_name">Business or display name</string>
+    <string name="provider_bio">Short bio &amp; experience</string>
+    <string name="provider_callout_fee">Call-out / minimum fee (€)</string>
+    <string name="provider_categories_label">Offered categories</string>
+    <string name="provider_neighborhoods_label">Covered neighborhoods</string>
+    <string name="provider_availability_label">Accepting new requests</string>
+    <string name="provider_profile_save">Save profile</string>
+    <string name="provider_profile_saved">Provider profile saved to Supabase.</string>
+    <string name="provider_error_no_category">Select at least one service category.</string>
+    <string name="provider_error_no_neighborhood">Select at least one neighborhood.</string>
+    <string name="section_eligible_requests">Eligible requests</string>
+    <string name="section_my_quotes">My quotes</string>
+    <string name="empty_eligible_title">No open eligible requests</string>
+    <string name="empty_eligible_body">Open customer requests matching your city and categories will appear here with coarse location only.</string>
+    <string name="empty_my_quotes_title">No quotes submitted yet</string>
+    <string name="empty_my_quotes_body">Open an eligible request above to send a quote in EUR.</string>
+    <string name="privacy_safe_badge">Coarse location only</string>
+    <string name="action_send_quote">Send quote</string>
+    <string name="already_quoted_label">Quote sent</string>
+
+    <!-- Submit Quote -->
+    <string name="submit_quote_title">Submit quote (EUR)</string>
+    <string name="submit_quote_amount">Total quote (€)</string>
+    <string name="submit_quote_hours">Estimated hours (optional)</string>
+    <string name="submit_quote_message">What is included</string>
+    <string name="submit_quote_message_hint">Explain materials, timing, or inspection notes.</string>
+    <string name="submit_quote_button">Send quote</string>
+    <string name="submit_quote_success">Quote submitted.</string>
+    <string name="validation_amount_positive">Enter an amount greater than €0.</string>
+
+    <!-- Request & Booking Status -->
+    <string name="status_open">Open</string>
+    <string name="status_booked">Booked</string>
+    <string name="status_cancelled">Cancelled</string>
+    <string name="booking_status_confirmed">Confirmed</string>
+    <string name="booking_status_scheduled">Scheduled</string>
+    <string name="booking_status_in_progress">In progress</string>
+    <string name="booking_status_completed">Completed</string>
+    <string name="booking_status_cancelled">Cancelled</string>
+
+    <!-- Booking Detail -->
+    <string name="booking_detail_title">Booking</string>
+    <string name="booking_reference_label">Reference</string>
+    <string name="booking_agreed_price">Agreed quote</string>
+    <string name="booking_participants_only">Visible only to the customer and assigned provider.</string>
+    <string name="booking_no_payments_note">MVP staging booking: no online payment is collected in-app.</string>
+    <string name="booking_next_action">Next action</string>
+    <string name="booking_action_schedule">Mark scheduled</string>
+    <string name="booking_action_start">Start work</string>
+    <string name="booking_action_complete">Mark completed</string>
+    <string name="booking_action_cancel">Cancel booking</string>
+    <string name="booking_timeline_title">Status timeline</string>
+    <string name="booking_updated">Booking status updated.</string>
+
+    <!-- States & Common -->
+    <string name="common_loading">Loading from Supabase…</string>
+    <string name="common_retry">Retry</string>
+    <string name="common_refresh">Refresh</string>
+    <string name="common_back_cd">Go back</string>
+    <string name="common_cancel">Cancel</string>
+    <string name="common_save">Save</string>
+    <string name="common_error_title">Could not reach Ergó backend</string>
+    <string name="common_error_network">Network unavailable or staging backend timed out. No offline mock data is shown.</string>
+    <string name="common_error_generic">Request failed. Please retry.</string>
+    <string name="common_dismiss">Dismiss</string>
+    <string name="common_request_created">Request published.</string>
+    <string name="common_booking_confirmed">Quote accepted and booking confirmed.</string>
+</resources>

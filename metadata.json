@@ -1,0 +1,6 @@
+{
+  "name": "Ergó",
+  "description": "Private MVP for local home services in Greece (Athens & Thessaloniki) with English and Greek locales, backed by Supabase Auth, Postgres RLS, and Edge Functions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
